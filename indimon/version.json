@@ -1,1 +1,1 @@
-{"id":"2026-12-01-c.mx4wqpex","nota":"Almacén › Entradas y salidas › Historial y consumos: ahora se filtra por cliente y por CN/COT, y cada movimiento muestra el cliente y la descripción del proyecto."}
+{"id":"2026-12-01-d.mx4xsmkk","nota":"Almacén › Historial y consumos: ahora se imprime un informe en PDF (todo lo filtrado o solo las filas marcadas) con número consecutivo INF-ALM, y queda la lista de informes impresos para reimprimir."}
